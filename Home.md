@@ -5,15 +5,15 @@ Given an array of integers, every element appears twice except for one. Find tha
 Note:
 Your algorithm should have a linear runtime complexity. Could you implement it without using extra memory?
 
-public class Solution {
-    public int singleNumber(int[] nums) {
-        int res = 0;
-        for(int num : nums) {
-            res ^= num;
+    public class Solution {
+        public int singleNumber(int[] nums) {
+            int res = 0;
+            for(int num : nums) {
+                res ^= num;
+            }
+            return res;
         }
-        return res;
     }
-}
 /*
 I'm sure for a lot of people this may be confusing as to why this works. The idea hinges on 3 properties of xor. 
 (1) that its a commutative operation (i.e. a xor b = b xor a). 
